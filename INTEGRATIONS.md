@@ -1,4 +1,4 @@
-<!-- Generated from badygov/MCP public L0 flags. Do not edit. catalog-source-sha: d5a1503daffba565737ca5e2c1c79556477be4a4 -->
+<!-- Generated from badygov/MCP public L0 flags. Do not edit. catalog-source-sha: 49ebc0e45cfb961e03ddbb135a7285567ed15e0e -->
 
 # Agenova hosted MCP catalog
 
@@ -99,6 +99,7 @@ Not `npx`. Personal Telegram/WhatsApp user sessions are omitted.
 |---|---|
 | Браузер MCP | [browser](https://agenova.ru/integrations/browser/) |
 | Справочник и маршруты MCP | [dgis](https://agenova.ru/integrations/dgis/) |
+| Базы MCP | [hive-data](https://agenova.ru/integrations/hive-data/) |
 | Работа по расписанию MCP | [hive-schedule](https://agenova.ru/integrations/hive-schedule/) |
 | Создание и хостинг сайтов MCP | [hive-sites](https://agenova.ru/integrations/hive-sites/) |
 | Яндекс Календарь MCP | [yandex-calendar](https://agenova.ru/integrations/yandex-calendar/) |

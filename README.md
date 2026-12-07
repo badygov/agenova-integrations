@@ -19,7 +19,7 @@ Agenova is a hosted AI agent for seller cabinets and CRM. You authorize integrat
 Live product pages: [agenova.ru/integrations](https://agenova.ru/integrations/).
 
 <!-- BEGIN GENERATED CATALOG -->
-<!-- catalog-source-sha: d5a1503daffba565737ca5e2c1c79556477be4a4 -->
+<!-- catalog-source-sha: 49ebc0e45cfb961e03ddbb135a7285567ed15e0e -->
 ## Hosted MCP jobs (hero)
 
 These seven are representative. They are not an official partnership.
@@ -36,7 +36,7 @@ These seven are representative. They are not an official partnership.
 
 ## Complete public catalog
 
-48 live public integrations. Details: [INTEGRATIONS.md](INTEGRATIONS.md).
+49 live public integrations. Details: [INTEGRATIONS.md](INTEGRATIONS.md).
 
 | MCP search name | Product page |
 |---|---|
@@ -54,6 +54,7 @@ These seven are representative. They are not an official partnership.
 | Google Search Console MCP | [google-search-console](https://agenova.ru/integrations/google-search-console/) |
 | Google Таблицы и документы MCP | [google-shared](https://agenova.ru/integrations/google-shared/) |
 | Вычисления MCP | [gpu-rental](https://agenova.ru/integrations/gpu-rental/) |
+| Базы MCP | [hive-data](https://agenova.ru/integrations/hive-data/) |
 | Работа по расписанию MCP | [hive-schedule](https://agenova.ru/integrations/hive-schedule/) |
 | Создание и хостинг сайтов MCP | [hive-sites](https://agenova.ru/integrations/hive-sites/) |
 | Почта MCP | [mail-imap](https://agenova.ru/integrations/mail-imap/) |
