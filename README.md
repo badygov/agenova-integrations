@@ -19,7 +19,7 @@ Agenova is a hosted AI agent for seller cabinets and CRM. You authorize integrat
 Live product pages: [agenova.ru/integrations](https://agenova.ru/integrations/).
 
 <!-- BEGIN GENERATED CATALOG -->
-<!-- catalog-source-sha: d48b5055e79a19c2efc616365596622c4ddbc521 -->
+<!-- catalog-source-sha: 402ea996db054c98322aedd33a894a4bd46c19f7 -->
 ## Hosted MCP jobs (hero)
 
 These seven are representative. They are not an official partnership.
