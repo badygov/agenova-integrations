@@ -19,7 +19,7 @@ Agenova is a hosted AI agent for seller cabinets and CRM. You authorize integrat
 Live product pages: [agenova.ru/integrations](https://agenova.ru/integrations/).
 
 <!-- BEGIN GENERATED CATALOG -->
-<!-- catalog-source-sha: 1a976b3666a11fd9d4b8db1d779ae6d91dc9065f -->
+<!-- catalog-source-sha: f89307af6c2547d76f9bf56a262510c6a9255be1 -->
 ## Hosted MCP jobs (hero)
 
 These seven are representative. They are not an official partnership.
@@ -36,7 +36,7 @@ These seven are representative. They are not an official partnership.
 
 ## Complete public catalog
 
-49 live public integrations. Details: [INTEGRATIONS.md](INTEGRATIONS.md).
+50 live public integrations. Details: [INTEGRATIONS.md](INTEGRATIONS.md).
 
 | MCP search name | Product page |
 |---|---|
@@ -57,6 +57,7 @@ These seven are representative. They are not an official partnership.
 | Базы MCP | [hive-data](https://agenova.ru/integrations/hive-data/) |
 | Работа по расписанию MCP | [hive-schedule](https://agenova.ru/integrations/hive-schedule/) |
 | Создание и хостинг сайтов MCP | [hive-sites](https://agenova.ru/integrations/hive-sites/) |
+| Камеры и регистраторы MCP | [ip-cameras](https://agenova.ru/integrations/ip-cameras/) |
 | Почта MCP | [mail-imap](https://agenova.ru/integrations/mail-imap/) |
 | MAX-бот MCP | [max-bot](https://agenova.ru/integrations/max-bot/) |
 | Текст из документов MCP | [mistral-ocr-bridge](https://agenova.ru/integrations/mistral-ocr-bridge/) |
