@@ -19,7 +19,7 @@ Agenova is a hosted AI agent for seller cabinets and CRM. You authorize integrat
 Live product pages: [agenova.ru/integrations](https://agenova.ru/integrations/).
 
 <!-- BEGIN GENERATED CATALOG -->
-<!-- catalog-source-sha: 239e191fb79e99203398a700662f253557400f3d -->
+<!-- catalog-source-sha: 0a852c6d7d6b722d574c0e59ed8721ad2d867131 -->
 ## Hosted MCP jobs (hero)
 
 These seven are representative. They are not an official partnership.
@@ -36,7 +36,7 @@ These seven are representative. They are not an official partnership.
 
 ## Complete public catalog
 
-50 live public integrations. Details: [INTEGRATIONS.md](INTEGRATIONS.md).
+51 live public integrations. Details: [INTEGRATIONS.md](INTEGRATIONS.md).
 
 | MCP search name | Product page |
 |---|---|
@@ -49,6 +49,7 @@ These seven are representative. They are not an official partnership.
 | Битрикс24 MCP — задачи | [bitrix-tasks](https://agenova.ru/integrations/bitrix-tasks/) |
 | Браузер MCP | [browser](https://agenova.ru/integrations/browser/) |
 | Компьютер MCP | [computer](https://agenova.ru/integrations/computer/) |
+| Рабочий стол MCP | [desktop](https://agenova.ru/integrations/desktop/) |
 | Справочник и маршруты MCP | [dgis](https://agenova.ru/integrations/dgis/) |
 | Fal.ai MCP | [fal-bridge](https://agenova.ru/integrations/fal-bridge/) |
 | ГЛОНАССSoft MCP | [glonasssoft](https://agenova.ru/integrations/glonasssoft/) |
