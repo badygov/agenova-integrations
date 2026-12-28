@@ -1,4 +1,4 @@
-<!-- Generated from badygov/MCP public L0 flags. Do not edit. catalog-source-sha: 0a852c6d7d6b722d574c0e59ed8721ad2d867131 -->
+<!-- Generated from badygov/MCP public L0 flags. Do not edit. catalog-source-sha: 3eeb922ccb93b0dda165d29fbd53712284ce958c -->
 
 # Agenova hosted MCP catalog
 
